@@ -1,0 +1,84 @@
+action,kind,support_pct,rule_support_pct,confidence_pct,lift
+requested,booking itself,9.6,8.4,87.3,2.24
+pending,booking itself,10.9,9.3,85.5,2.19
+agree_terms_check,booking itself,2.2,1.7,80.7,2.07
+at_checkpoint,booking itself,3.5,2.7,76.8,1.97
+message_to_host_focus,browsing signal,2.1,1.6,76.4,1.96
+ajax_photo_widget_form_iframe,browsing signal,2.9,2.1,72.5,1.86
+complete_status,booking itself,5.3,3.8,72.6,1.86
+complete_redirect,booking itself,2.4,1.7,72.4,1.86
+travel_plans_current,booking itself,11.7,8.4,71.4,1.83
+populate_from_facebook,browsing signal,3.9,2.7,69.2,1.77
+verify,ID / paperwork,17.8,12.2,68.5,1.76
+qt_reply_v2,browsing signal,4.1,2.7,67.3,1.73
+jumio_redirect,ID / paperwork,3.4,2.3,67.3,1.73
+request_new_confirm_email,ID / paperwork,3.5,2.4,67.0,1.72
+cancellation_policies,browsing signal,7.8,5.2,65.9,1.69
+kba_update,ID / paperwork,4.4,2.9,65.7,1.69
+delete,browsing signal,2.2,1.4,64.3,1.65
+ajax_image_upload,browsing signal,7.0,4.5,63.9,1.64
+kba,ID / paperwork,5.1,3.3,63.7,1.63
+profile_pic,browsing signal,7.6,4.8,63.6,1.63
+connect,browsing signal,5.2,3.3,62.7,1.61
+qt2,browsing signal,10.7,6.7,62.8,1.61
+jumio_token,ID / paperwork,4.6,2.9,62.9,1.61
+this_hosting_reviews,browsing signal,2.3,1.4,62.2,1.6
+impressions,browsing signal,4.1,2.5,61.1,1.57
+languages_multiselect,browsing signal,3.3,2.0,61.0,1.56
+identity,ID / paperwork,9.8,5.9,60.0,1.54
+handle_vanity_url,browsing signal,2.2,1.3,59.2,1.52
+reviews_new,browsing signal,3.4,2.0,58.7,1.51
+edit_verification,ID / paperwork,8.2,4.8,58.6,1.5
+phone_number_widget,ID / paperwork,5.4,3.1,58.0,1.49
+references,browsing signal,4.0,2.3,58.0,1.49
+edit,browsing signal,15.6,8.5,54.3,1.39
+callback,browsing signal,7.2,3.8,52.6,1.35
+show_personalize,browsing signal,17.8,9.3,52.5,1.35
+my,browsing signal,5.5,2.8,50.5,1.3
+ajax_referral_banner_type,browsing signal,3.6,1.8,50.6,1.3
+confirm_email,ID / paperwork,42.0,21.1,50.4,1.29
+ajax_check_dates,browsing signal,15.3,7.7,50.2,1.29
+recommended_listings,browsing signal,7.7,3.9,50.0,1.28
+ajax_lwlb_contact,browsing signal,14.5,7.3,50.0,1.28
+dashboard,browsing signal,40.0,20.0,49.9,1.28
+faq,browsing signal,3.8,1.9,49.5,1.27
+account,browsing signal,5.2,2.6,49.1,1.26
+ajax_get_referrals_amt,browsing signal,9.2,4.5,48.8,1.25
+calendar_tab_inner2,browsing signal,10.1,4.9,48.5,1.25
+ask_question,browsing signal,23.3,11.2,48.1,1.23
+signup_login,browsing signal,4.5,2.2,48.0,1.23
+ajax_referral_banner_experiment_type,browsing signal,4.1,1.9,47.5,1.22
+ajax_refresh_subtotal,browsing signal,46.8,22.1,47.2,1.21
+track_page_view,browsing signal,7.6,3.5,46.7,1.2
+payment_methods,browsing signal,2.6,1.2,45.2,1.16
+similar_listings,browsing signal,47.3,21.2,44.9,1.15
+facebook_auto_login,browsing signal,2.8,1.2,44.3,1.14
+personalize,browsing signal,57.7,25.3,43.9,1.13
+lookup,browsing signal,27.6,12.0,43.5,1.12
+open_graph_setting,browsing signal,6.3,2.7,43.4,1.11
+hosting_social_proof,browsing signal,3.6,1.6,43.3,1.11
+search_results,browsing signal,37.8,16.3,43.2,1.11
+other_hosting_reviews_first,browsing signal,14.2,6.1,42.9,1.1
+header_userpic,browsing signal,77.0,33.0,42.9,1.1
+authenticate,browsing signal,24.7,10.5,42.7,1.09
+create,browsing signal,66.8,28.0,42.0,1.08
+index,browsing signal,64.7,26.6,41.0,1.05
+faq_category,browsing signal,2.0,0.8,40.9,1.05
+populate_help_dropdown,browsing signal,4.2,1.7,40.5,1.04
+show,browsing signal,77.8,30.9,39.7,1.02
+settings,browsing signal,2.3,0.9,39.0,1.0
+update,browsing signal,41.2,15.9,38.7,0.99
+listings,browsing signal,13.5,5.0,37.3,0.96
+payment_instruments,browsing signal,5.2,1.9,36.7,0.94
+click,browsing signal,4.1,1.5,35.3,0.9
+notifications,browsing signal,18.7,6.3,33.5,0.86
+new,browsing signal,3.9,1.3,33.4,0.86
+unavailabilities,browsing signal,9.7,3.1,32.0,0.82
+active,browsing signal,28.7,9.1,31.7,0.81
+reviews,browsing signal,12.8,3.8,29.4,0.76
+social_connections,browsing signal,14.0,4.1,29.2,0.75
+collections,browsing signal,9.2,2.6,28.5,0.73
+search,browsing signal,16.1,4.5,27.9,0.72
+campaigns,browsing signal,17.9,5.0,27.9,0.71
+set_user,browsing signal,5.4,1.0,18.2,0.47
+manage_listing,browsing signal,5.5,1.0,18.2,0.47

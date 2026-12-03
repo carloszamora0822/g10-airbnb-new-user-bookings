@@ -1,0 +1,11 @@
+experiment,model,features,train_rows,ndcg5,top1_acc,fit_seconds
+E0,Popularity baseline,none,170121,0.8219,0.6172,0.0
+E1,Boosted trees,user only,170121,0.8349,0.6534,26.0
+E1,Boosted trees,user + clicks,170121,0.8521,0.7013,58.1
+E1,Boosted trees,user + clicks,33136,0.853,0.704,12.5
+E2,Decision tree (depth 4),user + clicks,33136,0.8489,0.6922,0.2
+E2,Naive Bayes,user + clicks,33136,0.598,0.4561,0.3
+E2,Logistic regression,user + clicks,33136,0.8426,0.6827,1.3
+E2,kNN (k = 50),user + clicks,33136,0.8392,0.6721,1.8
+E2,Random forest,user + clicks,33136,0.8516,0.7005,1.8
+E2,Boosted trees,user + clicks,33136,0.853,0.704,12.8

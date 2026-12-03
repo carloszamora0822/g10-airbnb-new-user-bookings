@@ -1,0 +1,5 @@
+step,metric,model,naive
+1. Will they book?,AUC,0.8364,0.5
+1. Will they book?,accuracy,0.7721,0.6172
+2. Where? (bookers only),top guess right,0.6938,0.6946
+Combined,NDCG@5,0.8524,0.8219

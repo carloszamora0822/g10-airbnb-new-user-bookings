@@ -1,0 +1,6 @@
+column,train_pct_missing,test_pct_missing
+age,41.2,46.5
+gender (unknown),44.8,54.4
+first_affiliate_tracked,2.8,0.0
+date_first_booking,58.3,100.0
+click logs (sessions),65.4,0.7

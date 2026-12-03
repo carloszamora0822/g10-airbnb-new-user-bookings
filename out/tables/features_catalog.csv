@@ -1,0 +1,9 @@
+group,features,examples
+Profile,6,"age, age_missing, gender=-unknown-"
+Signup,52,"signup_weekday, first_active_hour, days_active_before_signup"
+Marketing,28,"affiliate_channel=api, affiliate_channel=content, affiliate_channel=direct"
+Clicks: volume,7,"has_sessions, log_events, log_unique_actions"
+Clicks: action type,11,"type=-unknown-, type=booking_request, type=booking_response"
+Clicks: top actions,60,"act=active, act=ajax_check_dates, act=ajax_get_referrals_amt"
+Clicks: top details,40,"detail=-unknown-, detail=change_contact_host_dates, detail=change_trip_characteristics"
+Clicks: device,4,"device=desktop, device=phone, device=tablet/app"

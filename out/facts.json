@@ -1,0 +1,188 @@
+{
+  "features": {
+    "n_features": 208,
+    "n_click_rows": 10567737,
+    "n_users_rows": 275547,
+    "n_user_features": 86,
+    "n_click_features": 122,
+    "top_actions_kept": 60,
+    "top_details_kept": 40,
+    "pct_click_rows_covered_by_top_actions": 95.4,
+    "n_distinct_actions": 359
+  },
+  "models": {
+    "baseline_order": [
+      "NDF",
+      "US",
+      "other",
+      "FR",
+      "IT"
+    ],
+    "baseline_ndcg5": 0.8219,
+    "baseline_top1": 0.6172,
+    "n_valid": 43330,
+    "n_train_all": 170121,
+    "n_train_era": 33136,
+    "valid_ndf_pct": 61.7,
+    "training_set_results": {
+      "All older users, user columns only": 0.8349,
+      "All older users, user + click columns": 0.8521,
+      "Only click-era users (Jan to Mar 2014), user + click columns": 0.853
+    },
+    "training_set_winner": "Only click-era users (Jan to Mar 2014), user + click columns",
+    "tree_best_depth": 4,
+    "best_model": "Boosted trees",
+    "best_ndcg5": 0.853,
+    "best_top1": 0.704,
+    "gain_over_baseline": 0.0311,
+    "stage1_auc": 0.8364,
+    "stage1_accuracy": 0.7721,
+    "stage1_majority_accuracy": 0.6172,
+    "stage2_top1_among_bookers": 0.6938,
+    "stage2_always_us_accuracy": 0.6946,
+    "stage2_hit5_among_bookers": 0.9293,
+    "two_stage_ndcg5": 0.8524,
+    "top_feature_group": "Profile",
+    "pct_same_top5_set_as_baseline": 51.3,
+    "pct_first_guess": {
+      "NDF": 69.4,
+      "US": 30.5,
+      "other": 0.1,
+      "FR": 0.0,
+      "IT": 0.0
+    },
+    "pct_us_ranked_first": 30.5,
+    "pct_in_top5_overall": 96.1,
+    "submission_model": "Boosted trees",
+    "final_train_rows": 76466,
+    "n_test_predicted": 62096,
+    "test_first_guess": {
+      "NDF": 75.4,
+      "US": 24.5,
+      "FR": 0.0,
+      "other": 0.0,
+      "IT": 0.0,
+      "ES": 0.0,
+      "CA": 0.0,
+      "GB": 0.0
+    }
+  },
+  "patterns": {
+    "n_session_users": 73815,
+    "p_book_session_users": 39.0,
+    "n_actions_tested": 83,
+    "min_support_pct": 2.0,
+    "top_signal": {
+      "action": "message_to_host_focus",
+      "kind": "browsing signal",
+      "support_pct": 2.1,
+      "rule_support_pct": 1.6,
+      "confidence_pct": 76.4,
+      "lift": 1.96
+    },
+    "lowest_signal": {
+      "action": "manage_listing",
+      "kind": "browsing signal",
+      "support_pct": 5.5,
+      "rule_support_pct": 1.0,
+      "confidence_pct": 18.2,
+      "lift": 0.47
+    },
+    "n_lift_above_1_5": 15,
+    "n_lift_below_1": 15,
+    "booking_itself_top": {
+      "action": "requested",
+      "kind": "booking itself",
+      "support_pct": 9.6,
+      "rule_support_pct": 8.4,
+      "confidence_pct": 87.3,
+      "lift": 2.24
+    },
+    "k": 5,
+    "silhouette": 0.295,
+    "pca_var_explained_pct": 45.7,
+    "segments": {
+      "Desktop planners": {
+        "pct_of_users": 55.9,
+        "booking_rate": 47.0
+      },
+      "Message first": {
+        "pct_of_users": 1.5,
+        "booking_rate": 40.9
+      },
+      "Tablet and app users": {
+        "pct_of_users": 10.5,
+        "booking_rate": 31.8
+      },
+      "Quick visitors": {
+        "pct_of_users": 18.9,
+        "booking_rate": 28.3
+      },
+      "Phone browsers": {
+        "pct_of_users": 13.2,
+        "booking_rate": 25.9
+      }
+    },
+    "best_segment": "Desktop planners",
+    "worst_segment": "Phone browsers",
+    "booking_rate_gap_pts": 21.1
+  },
+  "profile": {
+    "n_train": 213451,
+    "n_test": 62096,
+    "n_users_total": 275547,
+    "train_dates": [
+      "2010-01-01",
+      "2014-06-30"
+    ],
+    "test_dates": [
+      "2014-07-01",
+      "2014-09-30"
+    ],
+    "last_booking_date": "2015-06-29",
+    "pct_train_with_sessions": 34.6,
+    "pct_test_with_sessions": 99.3,
+    "n_train_with_sessions": 73815,
+    "n_test_with_sessions": 61668,
+    "first_session_signup": "2014-01-01",
+    "pct_ndf": 58.35,
+    "pct_us": 29.22,
+    "pct_ndf_plus_us": 87.6,
+    "pct_rest_10_countries": 12.4,
+    "pct_us_among_bookers": 70.2,
+    "pct_test_dfb_filled": 0.0,
+    "dfb_missing_equals_ndf": true,
+    "median_days_signup_to_booking": 3.0,
+    "pct_book_within_week": 62.3,
+    "pct_age_missing_train": 41.2,
+    "pct_age_missing_test": 46.5,
+    "n_age_105": 1131,
+    "n_age_2014": 710,
+    "pct_age_junk": 1.3,
+    "pct_gender_unknown": 44.8,
+    "median_age": 34.0,
+    "ndf_rate_by_year": {
+      "2010": 42.5,
+      "2011": 45.4,
+      "2012": 55.0,
+      "2013": 59.2,
+      "2014": 61.8
+    },
+    "signups_2014_h1": 76466,
+    "signups_2013_h1": 33542,
+    "booking_rate_overall": 41.7,
+    "booking_rate_age_missing": 24.0,
+    "booking_rate_age_known": 54.7,
+    "booking_rate_gender_unknown": 30.3,
+    "booking_rate_by_app": {
+      "Web": 43.8,
+      "iOS": 29.0,
+      "Moweb": 34.2,
+      "Android": 22.6
+    },
+    "pct_us_of_bookers_en": 70.2,
+    "pct_us_of_bookers_non_en": 68.2,
+    "pct_us_bookers_18_24": 64.9,
+    "pct_us_bookers_65p": 64.4
+  }
+}

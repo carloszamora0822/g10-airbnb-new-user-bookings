@@ -1,0 +1,11 @@
+{
+  "n_features": 208,
+  "n_click_rows": 10567737,
+  "n_users_rows": 275547,
+  "n_user_features": 86,
+  "n_click_features": 122,
+  "top_actions_kept": 60,
+  "top_details_kept": 40,
+  "pct_click_rows_covered_by_top_actions": 95.4,
+  "n_distinct_actions": 359
+}

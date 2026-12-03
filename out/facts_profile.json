@@ -1,0 +1,58 @@
+{
+  "n_train": 213451,
+  "n_test": 62096,
+  "n_users_total": 275547,
+  "train_dates": [
+    "2010-01-01",
+    "2014-06-30"
+  ],
+  "test_dates": [
+    "2014-07-01",
+    "2014-09-30"
+  ],
+  "last_booking_date": "2015-06-29",
+  "pct_train_with_sessions": 34.6,
+  "pct_test_with_sessions": 99.3,
+  "n_train_with_sessions": 73815,
+  "n_test_with_sessions": 61668,
+  "first_session_signup": "2014-01-01",
+  "pct_ndf": 58.35,
+  "pct_us": 29.22,
+  "pct_ndf_plus_us": 87.6,
+  "pct_rest_10_countries": 12.4,
+  "pct_us_among_bookers": 70.2,
+  "pct_test_dfb_filled": 0.0,
+  "dfb_missing_equals_ndf": true,
+  "median_days_signup_to_booking": 3.0,
+  "pct_book_within_week": 62.3,
+  "pct_age_missing_train": 41.2,
+  "pct_age_missing_test": 46.5,
+  "n_age_105": 1131,
+  "n_age_2014": 710,
+  "pct_age_junk": 1.3,
+  "pct_gender_unknown": 44.8,
+  "median_age": 34.0,
+  "ndf_rate_by_year": {
+    "2010": 42.5,
+    "2011": 45.4,
+    "2012": 55.0,
+    "2013": 59.2,
+    "2014": 61.8
+  },
+  "signups_2014_h1": 76466,
+  "signups_2013_h1": 33542,
+  "booking_rate_overall": 41.7,
+  "booking_rate_age_missing": 24.0,
+  "booking_rate_age_known": 54.7,
+  "booking_rate_gender_unknown": 30.3,
+  "booking_rate_by_app": {
+    "Web": 43.8,
+    "iOS": 29.0,
+    "Moweb": 34.2,
+    "Android": 22.6
+  },
+  "pct_us_of_bookers_en": 70.2,
+  "pct_us_of_bookers_non_en": 68.2,
+  "pct_us_bookers_18_24": 64.9,
+  "pct_us_bookers_65p": 64.4
+}

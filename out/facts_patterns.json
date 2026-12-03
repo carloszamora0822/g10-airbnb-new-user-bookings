@@ -1,0 +1,60 @@
+{
+  "n_session_users": 73815,
+  "p_book_session_users": 39.0,
+  "n_actions_tested": 83,
+  "min_support_pct": 2.0,
+  "top_signal": {
+    "action": "message_to_host_focus",
+    "kind": "browsing signal",
+    "support_pct": 2.1,
+    "rule_support_pct": 1.6,
+    "confidence_pct": 76.4,
+    "lift": 1.96
+  },
+  "lowest_signal": {
+    "action": "manage_listing",
+    "kind": "browsing signal",
+    "support_pct": 5.5,
+    "rule_support_pct": 1.0,
+    "confidence_pct": 18.2,
+    "lift": 0.47
+  },
+  "n_lift_above_1_5": 15,
+  "n_lift_below_1": 15,
+  "booking_itself_top": {
+    "action": "requested",
+    "kind": "booking itself",
+    "support_pct": 9.6,
+    "rule_support_pct": 8.4,
+    "confidence_pct": 87.3,
+    "lift": 2.24
+  },
+  "k": 5,
+  "silhouette": 0.295,
+  "pca_var_explained_pct": 45.7,
+  "segments": {
+    "Desktop planners": {
+      "pct_of_users": 55.9,
+      "booking_rate": 47.0
+    },
+    "Message first": {
+      "pct_of_users": 1.5,
+      "booking_rate": 40.9
+    },
+    "Tablet and app users": {
+      "pct_of_users": 10.5,
+      "booking_rate": 31.8
+    },
+    "Quick visitors": {
+      "pct_of_users": 18.9,
+      "booking_rate": 28.3
+    },
+    "Phone browsers": {
+      "pct_of_users": 13.2,
+      "booking_rate": 25.9
+    }
+  },
+  "best_segment": "Desktop planners",
+  "worst_segment": "Phone browsers",
+  "booking_rate_gap_pts": 21.1
+}

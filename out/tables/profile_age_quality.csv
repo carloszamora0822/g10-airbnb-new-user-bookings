@@ -1,0 +1,9 @@
+age_value,users,pct
+missing,87990,41.22
+under 18,158,0.07
+kept 18 to 90,122760,57.51
+91 to 104,329,0.15
+105,1131,0.53
+106 to 1899,304,0.14
+a birth year (1900 to 2000),29,0.01
+a recent year (2001+),750,0.35

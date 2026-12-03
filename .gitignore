@@ -1,0 +1,8 @@
+# kaggle data: download it yourself (see README)
+data/
+# local stuff
+.venv/
+__pycache__/
+.DS_Store
+out/features.parquet
+out/log_*.txt

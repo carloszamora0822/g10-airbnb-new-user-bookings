@@ -1,0 +1,4 @@
+setup,train_rows,ndcg5
+"All older users, user columns only",170121,0.8349
+"All older users, user + click columns",170121,0.8521
+"Only click-era users (Jan to Mar 2014), user + click columns",33136,0.853

@@ -1,0 +1,6 @@
+segment,users,pct_of_users,booking_rate,median_events,median_hours_span,pct_clicks_phone,pct_clicks_tablet_app,pct_clicks_message,pct_age_missing,median_age,top_signup_app,top_first_device,pct_us_of_bookers,name
+1,41297,55.9,47.0,55.0,377.6,1.6,0.3,1.72,40.8,32.0,Web,Mac Desktop,68.9,Desktop planners
+4,1098,1.5,40.9,2.0,0.3,41.8,4.0,68.78,49.2,31.0,Web,iPhone,75.1,Message first
+2,7721,10.5,31.8,50.0,290.8,1.2,97.0,1.18,53.7,35.0,Web,iPad,67.4,Tablet and app users
+0,13979,18.9,28.3,6.0,11.9,8.1,3.8,3.4,46.7,32.0,Web,Mac Desktop,71.6,Quick visitors
+3,9720,13.2,25.9,51.0,224.4,95.8,0.3,0.73,51.3,30.0,iOS,iPhone,75.8,Phone browsers

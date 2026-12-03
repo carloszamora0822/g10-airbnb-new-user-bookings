@@ -1,0 +1,57 @@
+{
+  "baseline_order": [
+    "NDF",
+    "US",
+    "other",
+    "FR",
+    "IT"
+  ],
+  "baseline_ndcg5": 0.8219,
+  "baseline_top1": 0.6172,
+  "n_valid": 43330,
+  "n_train_all": 170121,
+  "n_train_era": 33136,
+  "valid_ndf_pct": 61.7,
+  "training_set_results": {
+    "All older users, user columns only": 0.8349,
+    "All older users, user + click columns": 0.8521,
+    "Only click-era users (Jan to Mar 2014), user + click columns": 0.853
+  },
+  "training_set_winner": "Only click-era users (Jan to Mar 2014), user + click columns",
+  "tree_best_depth": 4,
+  "best_model": "Boosted trees",
+  "best_ndcg5": 0.853,
+  "best_top1": 0.704,
+  "gain_over_baseline": 0.0311,
+  "stage1_auc": 0.8364,
+  "stage1_accuracy": 0.7721,
+  "stage1_majority_accuracy": 0.6172,
+  "stage2_top1_among_bookers": 0.6938,
+  "stage2_always_us_accuracy": 0.6946,
+  "stage2_hit5_among_bookers": 0.9293,
+  "two_stage_ndcg5": 0.8524,
+  "top_feature_group": "Profile",
+  "pct_same_top5_set_as_baseline": 51.3,
+  "pct_first_guess": {
+    "NDF": 69.4,
+    "US": 30.5,
+    "other": 0.1,
+    "FR": 0.0,
+    "IT": 0.0
+  },
+  "pct_us_ranked_first": 30.5,
+  "pct_in_top5_overall": 96.1,
+  "submission_model": "Boosted trees",
+  "final_train_rows": 76466,
+  "n_test_predicted": 62096,
+  "test_first_guess": {
+    "NDF": 75.4,
+    "US": 24.5,
+    "FR": 0.0,
+    "other": 0.0,
+    "IT": 0.0,
+    "ES": 0.0,
+    "CA": 0.0,
+    "GB": 0.0
+  }
+}
